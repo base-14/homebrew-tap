@@ -1,22 +1,22 @@
 class Scout < Formula
   desc "CLI for the Scout observability platform"
   homepage "https://github.com/base-14/scout-cli"
-  version "0.23.0"
+  version "0.23.1"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/base-14/public-apps/releases/download/scout-v#{version}/scout-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "9ca3177b3a6817b72590fa8ad6feea6eb2301459018c115f5bb9de9a58417bde"
+      sha256 "d0b43a1c0416011d63a8d32fc8ec000dbf916e9cfe28247c90ff7e9e385ddc03"
     end
     if Hardware::CPU.intel?
       url "https://github.com/base-14/public-apps/releases/download/scout-v#{version}/scout-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "f6581ed9c42cbb942b451bbd7124aec3236c0dd307d8993fa57e2c56f4cfcbb6"
+      sha256 "73b5821f5fe456010b0acacb113079e9a6c8998e29f60612ced4d8a331b0f19e"
     end
   end
 
   on_linux do
     url "https://github.com/base-14/public-apps/releases/download/scout-v#{version}/scout-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "4c44d6cbf88b87a67f71ff594c2f5df3bfb34f4195a0da9087bb0550ea7231db"
+    sha256 "ada8e5b72fe73721d10ca24f78a3240dad7ef97c499744a174596043ecffb48d"
   end
 
   def install
